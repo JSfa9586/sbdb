@@ -1,0 +1,42 @@
+# Knowledge Manager - Python Dependencies
+
+# Supabase client
+supabase>=2.0.0
+
+# Environment variables
+python-dotenv>=1.0.0
+
+# OpenAI API (for hybrid embedding - optional)
+openai>=1.0.0
+
+# Local embedding models (for hybrid embedding - optional)
+sentence-transformers>=2.2.0
+
+# Vector operations
+numpy>=1.24.0
+
+# HTTP requests
+requests>=2.31.0
+
+# JSON processing
+pydantic>=2.0.0
+
+# Text processing
+nltk>=3.8.0
+
+# Date/time utilities
+python-dateutil>=2.8.0
+
+# PostgreSQL direct connection (for database setup)
+psycopg2-binary>=2.9.0
+
+# PDF processing
+pymupdf>=1.23.0
+
+# OCR dependencies (Google Cloud Vision)
+pillow>=10.0.0
+pdf2image>=1.16.0
+
+# Note: For OCR functionality, also install:
+# - Poppler (for pdf2image): Download from https://github.com/oschwartz10612/poppler-windows/releases/
+# - Google Cloud Vision API Key: Set GOOGLE_VISION_API_KEY environment variable
